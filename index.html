@@ -3929,6 +3929,7 @@
         <a href="#doctor">원장 소개</a>
         <a href="#facility">시설</a>
         <a href="#columns">의학 칼럼</a>
+        <a href="wiki-index.html">의학 아카이브</a>
         <a href="#faq">FAQ</a>
         <a href="#visit">오시는 길</a>
       </nav>
@@ -3966,6 +3967,7 @@
         <a href="#doctor" data-close-drawer>대표원장 소개</a>
         <a href="#facility" data-close-drawer>시설 둘러보기</a>
         <a href="#columns" data-close-drawer>질환별 의학 칼럼</a>
+        <a href="wiki-index.html" data-close-drawer>의학 아카이브 (지식 그래프)</a>
         <a href="#faq" data-close-drawer>자주 묻는 질문(FAQ)</a>
         <a href="#notices" data-close-drawer>공지사항</a>
         <a href="#visit" data-close-drawer>진료시간 및 오시는 길</a>
@@ -4778,6 +4780,11 @@
             어려운 의학 용어 대신 환자분의 눈높이에서 통증의 원인과 정밀 진단,
             단계별 회복 과정을 차분하고 명확하게 정리했습니다.
           </p>
+          <div style="margin-top: 14px;">
+            <a href="wiki-index.html" class="btn btn-secondary" style="font-size: 0.86rem; padding: 0 18px; min-height: 44px;">
+              학술 의학 아카이브 (지식 그래프) 전체 보기 →
+            </a>
+          </div>
         </div>
 
         <div class="column-toolbar">
@@ -5151,11 +5158,19 @@
       <div class="article-body" id="articleModalBody"></div>
       <div style="margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap;">
         <a
+          href="wiki-index.html"
+          class="btn btn-secondary"
+          id="articleModalWikiLink"
+          style="flex: 1; min-width: 170px;"
+        >
+          독립 위키 문서로 보기 →
+        </a>
+        <a
           href="https://map.naver.com/p/entry/place/1255279596?placePath=%2Fbooking"
           target="_blank"
           rel="noopener noreferrer"
           class="btn btn-primary"
-          style="flex: 1;"
+          style="flex: 1; min-width: 190px;"
         >
           이 증상으로 진료 상담 예약하기
         </a>
@@ -6888,6 +6903,39 @@
         }
       }
 
+      const columnWikiMap = {
+        "1": "msk-shoulder-impingement.html",
+        "2": "msk-pelvic-tilt-turtle-neck.html",
+        "3": "msk-tennis-elbow.html",
+        "4": "msk-crossed-syndrome.html",
+        "5": "msk-slap-gird.html",
+        "6": "msk-swimmers-shoulder.html",
+        "7": "msk-jumpers-knee.html",
+        "8": "msk-ac-joint-pain.html",
+        "9": "msk-butt-wink-disc.html",
+        "10": "msk-itbs.html",
+        "11": "msk-posterior-tibial-tendinitis.html",
+        "12": "msk-achilles-tendinitis.html",
+        "13": "msk-plantar-fasciitis.html",
+        "14": "msk-tfcc-injury.html",
+        "16": "msk-cervical-disc.html",
+        "17": "msk-lumbar-disc.html",
+        "18": "msk-intercostal-strain.html",
+        "19": "msk-golfers-elbow.html",
+        "20": "msk-tennis-elbow.html",
+        "21": "msk-adductor-hamstring.html",
+        "22": "msk-pfps.html",
+        "23": "msk-frozen-shoulder.html",
+        "24": "msk-chondromalacia-patellae.html",
+        "25": "msk-chronic-ankle-instability.html",
+        "26": "msk-tmj-disorder.html",
+        "27": "msk-pelvic-asymmetry-scoliosis.html",
+        "28": "msk-spinal-stenosis.html",
+        "29": "msk-whiplash-injury.html",
+        "30": "msk-ta-cervical-headache.html"
+      };
+      const articleModalWikiLink = document.getElementById("articleModalWikiLink");
+
       function openArticleModal(id) {
         const col = medicalColumns.find((c) => String(c.id) === String(id));
         if (!col) return;
@@ -6895,6 +6943,13 @@
         articleModalCategory.textContent = col.category;
         articleModalCategory.setAttribute("data-cat", col.category);
         articleModalTitle.textContent = col.title;
+        if (articleModalWikiLink) {
+          const wikiHref = columnWikiMap[String(col.id)] || "wiki-index.html";
+          articleModalWikiLink.setAttribute("href", wikiHref);
+          articleModalWikiLink.textContent = columnWikiMap[String(col.id)]
+            ? "독립 위키 문서로 보기 →"
+            : "의학 아카이브 전체 보기 →";
+        }
         articleModalMeta.innerHTML =
           `작성일: <time datetime="${col.date}">${col.date}</time> · ${col.readTime || "의학 칼럼"} · 작성자: <button type="button" class="author-jump-link" id="modalAuthorJump">${authorText}</button>`;
         const modalAuthorJump = document.getElementById("modalAuthorJump");
