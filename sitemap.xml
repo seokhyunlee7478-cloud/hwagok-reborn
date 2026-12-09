@@ -106,7 +106,7 @@
     <loc>https://hgreborn.com/sport-golf.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://hgreborn.com/sport-tennis.html</loc>
@@ -314,6 +314,18 @@
   </url>
   <url>
     <loc>https://hgreborn.com/msk-rotator-cuff-tendinitis.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hgreborn.com/msk-lumbar-facet.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hgreborn.com/msk-ecu-tendinitis.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
