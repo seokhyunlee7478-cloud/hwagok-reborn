@@ -900,6 +900,225 @@ figure {
   color: #ffffff;
 }
 
+/* Clinical Depth Components (Differential Diagnosis, US/Dochim, Phased Rehab) */
+.clinical-diff-wrap {
+  margin: 14px 0 18px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  background: var(--color-surface);
+  -webkit-overflow-scrolling: touch;
+}
+
+.clinical-diff-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 0.87rem;
+  line-height: 1.62;
+  word-break: keep-all;
+}
+
+.clinical-diff-table thead th {
+  background: var(--color-navy);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 11px 13px;
+  font-size: 0.82rem;
+  letter-spacing: -0.01em;
+}
+
+.clinical-diff-table tbody td {
+  padding: 11px 13px;
+  border-top: 1px solid var(--color-border);
+  vertical-align: top;
+  color: var(--color-text-secondary);
+}
+
+.clinical-diff-table tbody tr:first-child td {
+  background: var(--color-primary-softer);
+  color: var(--color-text);
+}
+
+.clinical-diff-table tbody td:first-child {
+  font-weight: 800;
+  color: var(--color-navy);
+  white-space: nowrap;
+}
+
+.clinical-redflag {
+  margin: 14px 0 6px;
+  padding: 13px 16px;
+  border-radius: var(--radius-md);
+  background: #fdf6f3;
+  border: 1px solid #f2cfc2;
+  border-left: 4px solid #b84a27;
+  font-size: 0.86rem;
+  color: #5c2716;
+  line-height: 1.65;
+}
+
+.clinical-redflag strong {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #8f3216;
+  margin-bottom: 4px;
+}
+
+.clinical-mechanism-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 14px 0 8px;
+}
+
+.clinical-mech-card {
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clinical-mech-card.is-us {
+  border-top: 3px solid var(--color-primary);
+  background: linear-gradient(180deg, #f7fbfa 0%, #ffffff 42%);
+}
+
+.clinical-mech-card.is-dochim {
+  border-top: 3px solid var(--color-navy);
+  background: linear-gradient(180deg, #f4f7fb 0%, #ffffff 42%);
+}
+
+.clinical-mech-tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.clinical-mech-card.is-dochim .clinical-mech-tag {
+  background: #e8eff7;
+  color: var(--color-navy);
+}
+
+.clinical-mech-card h3 {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--color-navy);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.clinical-mech-card p {
+  font-size: 0.88rem;
+  color: var(--color-text-secondary);
+  line-height: 1.68;
+  margin: 0;
+}
+
+.clinical-mech-target {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px dashed var(--color-border);
+  font-size: 0.81rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.clinical-mech-target strong {
+  color: var(--color-navy);
+}
+
+.rehab-timeline {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 14px 0 8px;
+}
+
+.rehab-phase-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 15px 16px;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rehab-phase-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rehab-phase-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.rehab-phase-card.is-phase2 .rehab-phase-badge {
+  background: var(--color-primary-mid);
+}
+
+.rehab-phase-card.is-phase3 .rehab-phase-badge {
+  background: var(--color-navy);
+}
+
+.rehab-phase-goal {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.rehab-phase-card h3 {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.rehab-phase-card p {
+  font-size: 0.87rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.rehab-rtp-box {
+  margin-top: 10px;
+  padding: 13px 16px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-softer);
+  border: 1px solid rgba(15, 61, 62, 0.22);
+  font-size: 0.87rem;
+  color: var(--color-text);
+  line-height: 1.65;
+}
+
+.rehab-rtp-box strong {
+  color: var(--color-primary);
+}
+
 /* Medical Disclaimer & Clinic CTA inside Wiki Page */
 .wiki-disclaimer {
   margin-top: 24px;
@@ -1169,6 +1388,14 @@ figure {
   }
 
   .wiki-node-grid.is-three {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .clinical-mechanism-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rehab-timeline {
     grid-template-columns: repeat(3, 1fr);
   }
 }
