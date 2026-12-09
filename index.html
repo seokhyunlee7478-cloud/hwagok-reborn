@@ -73,8 +73,34 @@
         "name": "이석현",
         "alternateName": "이석현 대표원장",
         "jobTitle": "대표원장 · 한의사",
-        "description": "스포츠한의학회 팀닥터 프로그램을 이수한 화곡리본한의원 이석현 대표원장은 실시간 근골격계 초음파 진단과 초음파 유도하 약침, 추나치료, 체외충격파를 결합한 통합 한방 재활 진료를 시행합니다.",
+        "description": "대전대학교 한의과대학을 졸업하고 척추신경추나의학회 정회원 및 대한스포츠한의학회 팀닥터 수료 이력을 갖춘 화곡리본한의원 이석현 대표원장은 실시간 근골격계 초음파 진단을 바탕으로 초음파 유도하 약침, 체외충격파(ESWT), 추나치료의 3중 복합 한방 재활 진료를 시행합니다.",
         "image": "https://hgreborn.com/images/IMG_6055.PNG",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "대전대학교 한의과대학 (College of Korean Medicine, Daejeon University)"
+        },
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "척추신경추나의학회 (Korean Society of Chuna Manual Medicine for Spine & Nerves)"
+          },
+          {
+            "@type": "Organization",
+            "name": "대한스포츠한의학회 (Korean Society of Sports Korean Medicine)"
+          }
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certification",
+            "name": "한의사 면허"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "대한스포츠한의학회 팀닥터 수료"
+          }
+        ],
         "knowsAbout": [
           "초음파 유도하 약침",
           "추나치료",
@@ -3502,6 +3528,80 @@
       margin-bottom: 18px;
     }
 
+    .doctor-creds-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .doctor-cred-group {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--color-primary-softer);
+      border: 1px solid var(--color-border);
+    }
+
+    .doctor-cred-group.is-full {
+      grid-column: 1 / -1;
+    }
+
+    .doctor-cred-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .doctor-cred-title::before {
+      content: "";
+      width: 3px;
+      height: 12px;
+      border-radius: 2px;
+      background: var(--color-primary-mid);
+      display: inline-block;
+    }
+
+    .doctor-cred-list {
+      display: grid;
+      gap: 5px;
+    }
+
+    .doctor-cred-list li {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--color-text);
+      padding-left: 14px;
+      position: relative;
+      line-height: 1.55;
+    }
+
+    .doctor-cred-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--color-primary-mid);
+    }
+
+    .doctor-cred-note {
+      font-size: 0.83rem;
+      color: var(--color-text-secondary);
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      background: #f8fafc;
+      border: 1px solid var(--color-border);
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+
     .doctor-creds li {
       font-size: 0.87rem;
       font-weight: 600;
@@ -3836,6 +3936,11 @@
         grid-template-columns: 300px 1fr;
         gap: 34px;
         padding: 34px 36px;
+        align-items: start;
+      }
+
+      .doctor-creds-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .notice-grid {
@@ -4679,19 +4784,41 @@
             />
           </div>
           <div>
-            <span class="doctor-role-badge">화곡리본한의원 대표원장 · 한의사</span>
+            <span class="doctor-role-badge">현) 화곡리본한의원 대표원장 · 한의사</span>
             <h3 class="doctor-name">이석현 대표원장</h3>
             <p class="doctor-bio">
-              화곡리본한의원 대표원장 이석현 한의사는 스포츠한의학회 팀닥터 프로그램을 이수하였으며,
-              실시간 근골격계 초음파 진단을 바탕으로 초음파 유도하 약침, 추나치료, 체외충격파, 침·부항 및
-              종목별 재활 프로그램을 통합적으로 시행하고 있습니다.
+              화곡리본한의원 이석현 대표원장은 척추신경추나의학회 정회원이자 대한스포츠한의학회 팀닥터 수료 한의사로서,
+              실시간 근골격계 초음파 진단을 출발점으로 <strong>초음파 유도하 약침 · 체외충격파(ESWT) · 추나치료</strong>의
+              3중 복합 진료 프로토콜을 통해 통증 원인의 정밀 감별과 안정적인 기능 회복을 돕습니다.
             </p>
-            <ul class="doctor-creds" aria-label="이석현 대표원장 주요 약력 및 진료 분야">
-              <li>화곡리본한의원 대표원장 (서울 강서구 화곡역 6번 출구 도보 3분)</li>
-              <li>대한스포츠한의학회 팀닥터 프로그램 이수</li>
-              <li>주요 진료: 스포츠 운동 손상 · 초음파 유도하 약침 · 추나치료 · 체외충격파 · 척추·관절 재활 · 교통사고 후유증</li>
-              <li>평일 야간진료(20:30까지) 및 토요일 진료(14:00까지) 직접 진료</li>
-            </ul>
+            <div class="doctor-creds-grid" aria-label="이석현 대표원장 학력, 학회 활동 및 주요 경력">
+              <div class="doctor-cred-group">
+                <h4 class="doctor-cred-title">학력</h4>
+                <ul class="doctor-cred-list">
+                  <li>대전대학교 한의과대학 졸업</li>
+                </ul>
+              </div>
+              <div class="doctor-cred-group">
+                <h4 class="doctor-cred-title">학회 및 수련 활동</h4>
+                <ul class="doctor-cred-list">
+                  <li>척추신경추나의학회 정회원</li>
+                  <li>대한스포츠한의학회 팀닥터 수료</li>
+                </ul>
+              </div>
+              <div class="doctor-cred-group is-full">
+                <h4 class="doctor-cred-title">주요 경력</h4>
+                <ul class="doctor-cred-list">
+                  <li>현) 화곡리본한의원 대표원장 (서울 강서구 화곡역 6번 출구 도보 3분)</li>
+                  <li>전) 미래솔한의원 일산점 대표원장</li>
+                  <li>전) 미래솔한의원 압구정점 진료원장</li>
+                  <li>전) 허동석한의원 진료원장</li>
+                  <li>전) 모아한의원 강북점 진료원장</li>
+                </ul>
+              </div>
+            </div>
+            <p class="doctor-cred-note">
+              <strong>진료 안내:</strong> 스포츠 운동 손상 · 초음파 유도하 약침 · 추나치료 · 체외충격파(ESWT) · 척추·관절 재활 · 교통사고 후유증 &nbsp;|&nbsp; 평일 야간진료(20:30까지) 및 토요일 진료(14:00까지) 직접 진료
+            </p>
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
               <a
                 href="https://map.naver.com/p/entry/place/1255279596?placePath=%2Fbooking"
